@@ -26,14 +26,14 @@ npm run check      # validate data + tests + build
 
 Bir kerelik ayar: GitHub'da repo → **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 Sonrasında her `main` push'u `.github/workflows/pages.yml` ile otomatik derlenir ve şurada yayınlanır:
-`https://mehmetustattsc.github.io/FootWare/`
+`https://meistergames.github.io/FootWare/`
 
 ## Siteye gömme / Embed (WordPress + Elementor)
 
 Elementor'da **HTML** widget'ı ekle:
 
 ```html
-<iframe src="https://mehmetustattsc.github.io/FootWare/?lang=de"
+<iframe src="https://meistergames.github.io/FootWare/?lang=de"
         title="FootWare" loading="lazy"
         style="width:100%;max-width:640px;height:900px;border:0;display:block;margin:0 auto"></iframe>
 ```
